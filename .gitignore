@@ -1,0 +1,9 @@
+node_modules/
+repaired/
+tools/untrunc/
+tools/*.zip
+*.log
+*.mp4
+*.MP4
+*.rsv
+*.RSV

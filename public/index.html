@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MagicRSVrepair</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main class="shell">
+      <section class="header">
+        <div>
+          <p class="eyebrow">Sony FX30 / FX3 / XAVC</p>
+          <h1>MagicRSVrepair</h1>
+        </div>
+        <button id="checkButton" type="button">Check Setup</button>
+      </section>
+
+      <section class="panel">
+        <label>
+          Clip folder
+          <input id="folderPath" type="text" placeholder="E:\Project\M4ROOT\CLIP">
+        </label>
+        <div class="buttonRow">
+          <button id="scanButton" type="button">Scan Folder</button>
+          <button id="batchButton" type="button">Repair Checked</button>
+        </div>
+        <div id="queue" class="queue"></div>
+      </section>
+
+      <section class="panel">
+        <label>
+          Healthy reference MP4
+          <input id="referencePath" type="text" placeholder="D:\PRIVATE\M4ROOT\CLIP\FX30_0001.MP4">
+        </label>
+
+        <label>
+          Damaged RSV
+          <input id="damagedPath" type="text" placeholder="D:\PRIVATE\M4ROOT\CLIP\FX30_0002.RSV">
+        </label>
+
+        <label>
+          Output folder
+          <input id="outputDir" type="text">
+        </label>
+
+        <div class="options">
+          <label class="check">
+            <input id="sonyRsvMode" type="checkbox" checked>
+            Sony RSV mode
+          </label>
+          <label class="check">
+            <input id="verbose" type="checkbox">
+            Verbose log
+          </label>
+        </div>
+
+        <button id="repairButton" type="button">Repair Clip</button>
+      </section>
+
+      <section class="status">
+        <h2>Log</h2>
+        <pre id="log">Ready.</pre>
+      </section>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>
